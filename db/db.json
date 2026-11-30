@@ -1,0 +1,25 @@
+{
+    "tasks": [
+        {
+            "id": "12df12df",
+            "task": "Nachana Hye Naciyo ke sath",
+            "status": "pending"
+        },
+        {
+            "id": "12dfsdsf",
+            "task": "Lets Go for Walk",
+            "status": "pending"
+        }
+    ],
+    "users": [
+        {
+            "id": "4sd54s45s12",
+            "name": "Nadeem",
+            "task": [
+                "12df12df",
+                "12dfsdsf"
+            ],
+            "email": "nadeem@gmail.com"
+        }
+    ]
+}
