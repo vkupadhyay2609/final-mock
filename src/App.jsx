@@ -1,11 +1,15 @@
-
 import React from 'react'
-import { RouterProvider } from 'react-router-dom'
-import router from './router/Router'
+import AuthContext from './context/AuthContext'
+import AppRoutes from './routes/AppRoutes'
 
 const App = () => {
 
-    return <RouterProvider router={router} />
+    return (
+        <AuthContext>
+            <AppRoutes />
+        </AuthContext>
+    )
+
 }
 
 export default App

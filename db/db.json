@@ -1,25 +1,40 @@
 {
-    "tasks": [
-        {
-            "id": "12df12df",
-            "task": "Nachana Hye Naciyo ke sath",
-            "status": "pending"
-        },
-        {
-            "id": "12dfsdsf",
-            "task": "Lets Go for Walk",
-            "status": "pending"
-        }
-    ],
-    "users": [
-        {
-            "id": "4sd54s45s12",
-            "name": "Nadeem",
-            "task": [
-                "12df12df",
-                "12dfsdsf"
-            ],
-            "email": "nadeem@gmail.com"
-        }
-    ]
+  "tasks": [
+    {
+      "id": "12df12df",
+      "task": "Nachana Hye Naciyo ke sath",
+      "status": "pending"
+    },
+    {
+      "id": "12dfsdsf",
+      "task": "Lets Go for Walk",
+      "status": "pending"
+    },
+    {
+      "task": "eat",
+      "status": "pending",
+      "id": "pWjHgLeeE3U"
+    }
+  ],
+  "users": [
+    {
+      "id": "4sd54s45s12",
+      "name": "Nadeem",
+      "task": [
+        "12df12df",
+        "12dfsdsf"
+      ],
+      "email": "nadeem@gmail.com"
+    },
+    {
+      "name": "saurav",
+      "email": "S@gmail.com",
+      "password": "123456",
+      "task": [
+        "pWjHgLeeE3U"
+      ],
+      "id": "oHsBLs6pAd4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
